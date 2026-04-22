@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #c0392b;
+    padding-bottom: 10px;
+}
+
+#car-info {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#car-info h2 {
+    color: #c0392b;
+    margin-bottom: 15px;
+}
+
+#car-img {
+    max-width: 100%;
+    max-height: 250px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.hidden {
+    display: none;
+}
+
+#guess-ui {
+    background: white;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin: 10px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#make-list {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#guess-btn {
+    padding: 8px 20px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#guess-btn:hover:not(.disabled) {
+    background-color: #a93226;
+}
+
+#guess-btn.disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+p {
+    font-size: 15px;
+    color: #555;
+}
+
+span#correct {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+span#total {
+    font-weight: bold;
+    color: #333;
+}

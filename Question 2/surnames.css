@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #333;
+    padding-bottom: 8px;
+}
+
+div {
+    margin: 8px 0;
+}
+
+span {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+select {
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+input[type="range"] {
+    vertical-align: middle;
+    width: 100px;
+}
+
+input[type="color"] {
+    vertical-align: middle;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    cursor: pointer;
+    height: 28px;
+    width: 40px;
+}
+
+button {
+    padding: 6px 14px;
+    background-color: #4a90d9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+button:hover {
+    background-color: #357ab7;
+}
+
+#blendBtn {
+    background-color: #27ae60;
+}
+
+#blendBtn:hover {
+    background-color: #1e8449;
+}
+
+#applyBtn {
+    background-color: #8e44ad;
+}
+
+#applyBtn:hover {
+    background-color: #6c3483;
+}
+
+#customise {
+    background-color: #eaf0fb;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #c0d0e8;
+}
+
+#customise span {
+    width: auto;
+    margin-right: 6px;
+}
+
+#output {
+    position: relative;
+    width: 350px;
+    height: 300px;
+    border: 1px solid #999;
+    background-color: #fff;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.letter {
+    position: absolute;
+    font-size: 16px;
+}
